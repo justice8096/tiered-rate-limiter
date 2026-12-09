@@ -7,7 +7,7 @@
   "exports": { ".": "./src/index.js" },
   "scripts": { "test": "vitest run" },
   "author": "Justice",
-  "license": "MIT",
+  "license": "CC0-1.0",
   "keywords": ["rate-limit", "middleware", "express", "redis", "tier"],
   "devDependencies": { "vitest": "^3.0.0" }
 }

@@ -1,6 +1,6 @@
 ---
 name: tiered-rate-limiter
-description: Per-tier API rate limiting with Redis or in-memory fallback
+description: "Per-tier API rate limiting with Redis or in-memory fallback"
 version: 0.1.0
 ---
 

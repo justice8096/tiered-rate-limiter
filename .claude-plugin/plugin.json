@@ -1,0 +1,13 @@
+{
+  "name": "tiered-rate-limiter",
+  "version": "1.0.0",
+  "description": "Helps Claude design and write rate limiting for a Node.js API with a different limit for each subscription tier, a shared store and an in-memory fallback.",
+  "author": {
+    "name": "Justice E. Chase",
+    "url": "https://github.com/justice8096"
+  },
+  "license": "CC0-1.0",
+  "homepage": "https://github.com/justice8096/tiered-rate-limiter",
+  "repository": "https://github.com/justice8096/tiered-rate-limiter",
+  "keywords": ["rate-limiting", "api", "express", "nodejs", "middleware"]
+}
